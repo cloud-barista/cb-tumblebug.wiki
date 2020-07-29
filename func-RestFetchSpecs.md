@@ -1,17 +1,18 @@
 ---
 
-Code file: https://github.com/cloud-barista/cb-tumblebug/blob/master/src/mcir/spec.go
+Code file: https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcir/spec.go
 
 ---
 
 Call chain:
-1. POST `http://tb_ip:tb_port/tumblebug/ns/:nsId/resources/fetchSpecs` (in [apiserver.go](https://github.com/cloud-barista/cb-tumblebug/blob/master/src/apiserver/apiserver.go))
-2. `func RestFetchSpecs(c echo.Context) error` (in [spec.go](https://github.com/cloud-barista/cb-tumblebug/blob/master/src/mcir/spec.go))
+1. POST `http://tb_ip:tb_port/tumblebug/ns/:nsId/resources/fetchSpecs` (in [api/rest/server/server.go](https://github.com/cloud-barista/cb-tumblebug/blob/master/src/api/rest/server/server.go))
+2. `func RestFetchSpecs(c echo.Context) error` (in [api/rest/server/mcir/spec.go](https://github.com/cloud-barista/cb-tumblebug/blob/master/src/api/rest/server/mcir/spec.go))
+3. `func FetchSpecs(nsId string) (connConfigCount uint, specCount uint, err error)` (in [core/mcir/spec.go](https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcir/spec.go))
 
 ---
 
 Usage:
-Please refer to [fetch-specs.sh](https://github.com/cloud-barista/cb-tumblebug/blob/master/test/2020-04-29/5.spec/fetch-specs.sh)
+Please refer to [fetch-specs.sh](https://github.com/cloud-barista/cb-tumblebug/blob/master/test/official/7.spec/fetch-specs.sh)
 ```Shell
 curl -sX POST http://localhost:1323/tumblebug/ns/$NS_ID/resources/fetchSpecs
 ```
