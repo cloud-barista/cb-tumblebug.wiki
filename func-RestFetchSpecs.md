@@ -14,5 +14,8 @@ Call chain:
 Usage:
 Please refer to [fetch-specs.sh](https://github.com/cloud-barista/cb-tumblebug/blob/master/test/official/7.spec/fetch-specs.sh)
 ```Shell
-curl -sX POST http://localhost:1323/tumblebug/ns/$NS_ID/resources/fetchSpecs
+ApiUsername=default
+ApiPassword=default
+AUTH="Authorization: Basic $(echo -n $ApiUsername:$ApiPassword | base64)"
+curl -H "${AUTH}" -sX POST http://$TumblebugServer/tumblebug/ns/$NS_ID/resources/fetchSpecs | json_pp
 ```
