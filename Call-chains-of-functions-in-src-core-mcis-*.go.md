@@ -2,38 +2,49 @@ https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcis/control.
 
 | REST / gRPC function | Wrapper function | Core function |
 |---|---|---|
-|   | CoreDelAllMcis  | ListMcisId, DelMcis  |
-|   | CoreGetAllBenchmark  | BenchmarkAction  |
-|   | CoreGetAllMcis  | ListMcisId, (GetMcisStatus), ListVmId, (GetVmStatus)  |
-|   | CoreGetBenchmark  | BenchmarkAction  |
-|   | CoreGetMcisAction  | ControlMcisAsync  |
-|   | CoreGetMcisInfo  | GetMcisStatus, ListVmId, GetVmStatus  |
-|   | CoreGetMcisStatus  | ListVmId, GetMcisStatus  |
-|   | CoreGetMcisVmAction  | ControlVm  |
-|   | CoreGetMcisVmInfo  | GetVmStatus  |
-|   | CoreGetMcisVmStatus  | GetVmStatus  |
-|   | CorePostCmdMcis  | ListVmId, GetVmIp, GetVmSshKey, VerifySshUserName, RunSSHAsync  |
-|   | CorePostCmdMcisVm  | GetVmIp, GetVmSshKey, VerifySshUserName, RunSSH  |
-|   | CorePostMcis  | CreateMcis, ListVmId  |
-|   | CorePostMcisRecommand  | GetRecommendList  |
-|   | CorePostMcisVm  | AddVmToMcis, GetVmStatus  |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| (Exist)  | CoreDelAllMcis  | ListMcisId, DelMcis  |
+| (Exist)  | CoreGetAllBenchmark  | BenchmarkAction (→ CallMilkyway)  |
+| (Exist)  | CoreGetAllMcis  | ListMcisId, (GetMcisStatus), ListVmId, (GetVmStatus)  |
+| (Exist)  | CoreGetBenchmark  | BenchmarkAction  |
+| (Exist)  | CoreGetMcisAction  | ControlMcisAsync (→ CheckAllowedTransition, ControlVmAsync)  |
+| (Exist)  | CoreGetMcisInfo  | GetMcisStatus, ListVmId, GetVmStatus  |
+| (Exist)  | CoreGetMcisStatus  | ListVmId, GetMcisStatus  |
+| (Exist)  | CoreGetMcisVmAction  | ControlVm  |
+| (Exist)  | CoreGetMcisVmInfo  | GetVmStatus  |
+| (Exist)  | CoreGetMcisVmStatus  | GetVmStatus  |
+| (Exist)  | CorePostCmdMcis  | ListVmId, GetVmIp, GetVmSshKey, VerifySshUserName, RunSSHAsync  |
+| (Exist)  | CorePostCmdMcisVm  | GetVmIp, GetVmSshKey, VerifySshUserName, RunSSH  |
+| (Exist)  | CorePostMcis  | CreateMcis (→ AddVmToMcis → CreateVm), ListVmId  |
+| (Exist)  | CorePostMcisRecommand  | GetRecommendList  |
+| (Exist)  | CorePostMcisVm  | AddVmToMcis (→ CreateVm), GetVmStatus  |
+| ■■■  | ■■■  | ■■■  |
+| (Exist)  | CorePostMcisVm  | AddVmToMcis (→ CreateVm), GetVmStatus  |
+| (Exist)  | CoreGetBenchmark  | BenchmarkAction  |
+| -  | -  | (BenchmarkAction →) CallMilkyway  |
+| -  | -  | (ControlMcisAsync →) CheckAllowedTransition  |
+| -  | -  | (DelMcis →) ControlMcis  |
+| (Exist)  | CoreGetMcisAction  | ControlMcisAsync  |
+| (Exist)  | CoreGetMcisVmAction  | ControlVm  |
+| -  | -  | (ControlMcisAsync →) ControlVmAsync  |
+| (Exist)  | CorePostMcis  | CreateMcis (→ AddVmToMcis → CreateVm), ListVmId  |
+| (Exist)  | CorePostMcisVm  | (AddVmToMcis →) CreateVm  |
+| RestDelMcis <br> DeleteMcis  | -  | DelMcis (→ ControlMcis → ControlVm)  |
+| RestDelMcisVm <br> DeleteMcisVM  | -  | DelMcisVm  |
+| -  | -  | (CreateVm →) GetCloudLocation  |
+| -  | -  | GetMcisStatus  |
+| -  | -  | (ControlVmAsync → UpdateVmPublicIp →) GetVmCurrentPublicIp  |
+| -  | -  | GetVmIp  |
+| -  | -  | GetVmSpecId  |
+| -  | -  | GetVmSshKey  |
+| -  | -  | GetVmStatus  |
+| RestPostInstallAgentToMcis <br> InstallAgentToMcis  | -  | InstallAgentToMcis  |
+| -  | -  | (CoreGetAllMcis, CoreDelAllMcis →) ListMcisId  |
+| -  | -  | ListVmId  |
+| -  | -  | (CreateMcis, CheckAllowedTransition, ControlMcisAsync, GetMcisStatus →) UpdateMcisInfo  |
+| -  | -  | UpdateVmInfo  |
+| -  | -  | (ControlVmAsync, GetVmStatus →) UpdateVmPublicIp  |
+| main.go <br> Ticker for MCIS status validation  | -  | ValidateStatus  |
+| -  | -  | (InstallAgentToMcis, CorePostCmdMcisVm, CorePostCmdMcis →) VerifySshUserName  |
 |   |   |   |
 |   |   |   |
 |   |   |   |
