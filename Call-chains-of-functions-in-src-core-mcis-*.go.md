@@ -55,3 +55,53 @@ https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcis/control.
 |   |   |   |
 |   |   |   |
 |   |   |   |
+
+---
+
+https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcis/monitor.go
+
+| REST / gRPC function | Wrapper function | Core function |
+|---|---|---|
+| -  | -  | (GetMonitoringData →) CallGetMonitoringAsync  |
+| -  | -  | (InstallMonitorAgentToMcis →) CallMonitoringAsync  |
+| RestGetMonitorData <br> GetMonitorData  | -  | GetMonitoringData  |
+| RestPostInstallMonitorAgentToMcis <br> InstallMonitorAgentToMcis  | -  | InstallMonitorAgentToMcis  |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+---
+
+https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcis/sshrun.go
+
+| REST / gRPC function | Wrapper function | Core function |
+|---|---|---|
+| -  | -  | Close  |
+| -  | -  | (SSHRun, SSHCopy →) Connect  |
+| -  | -  | (SSHRunByKeyPath, SSHCopyByKeyPath →) ConnectKeyPath  |
+| -  | -  | (SSHCopy, SSHCopyByKeyPath →) Copy  |
+| -  | -  | (Connect →) getClientConfig  |
+| -  | -  | (SSHRun, SSHRunByKeyPath →) RunCommand  |
+| -  | -  | SSHCopy  |
+| -  | -  | SSHCopyByKeyPath  |
+| -  | -  | (utility.go RunSSH, RunSSHAsync →) SSHRun  |
+| -  | -  | SSHRunByKeyPath  |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+|   |   |   |
+
+---
+
+https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcis/utility.go
+
+| REST / gRPC function | Wrapper function | Core function |
+|---|---|---|
+| RestCheckMcis <br> CheckMcis  | -  | LowerizeAndCheckMcis  |
+| RestCheckVm <br> CheckVm  | -  | LowerizeAndCheckVm  |
+| -  | -  | (VerifySshUserName, CorePostCmdMcisVm →) RunSSH  |
+| -  | -  | (InstallAgentToMcis, CorePostCmdMcis →) RunSSHAsync  |
+|   |   |   |
