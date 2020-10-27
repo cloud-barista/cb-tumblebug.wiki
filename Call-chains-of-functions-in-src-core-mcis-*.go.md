@@ -7,10 +7,10 @@ https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcis/control.
 | (Exist)  | CoreGetAllMcis  | ListMcisId, (GetMcisStatus), ListVmId, (GetVmStatus)  |
 | (Exist)  | CoreGetBenchmark  | BenchmarkAction  |
 | (Exist)  | CoreGetMcisAction  | ControlMcisAsync (→ CheckAllowedTransition, ControlVmAsync)  |
-| (Exist)  | CoreGetMcisInfo  | GetMcisStatus, ListVmId, GetVmStatus  |
+| RestGetMcis <br> GetMcisInfo  | CoreGetMcisInfo  | GetMcisStatus, ListVmId, GetVmStatus  |
 | (Exist)  | CoreGetMcisStatus  | ListVmId, GetMcisStatus  |
 | (Exist)  | CoreGetMcisVmAction  | ControlVm  |
-| (Exist)  | CoreGetMcisVmInfo  | GetVmStatus  |
+| RestGetMcisVm <br> GetMcisVMInfo  | CoreGetMcisVmInfo  | GetVmStatus  |
 | (Exist)  | CoreGetMcisVmStatus  | GetVmStatus  |
 | (Exist)  | CorePostCmdMcis  | ListVmId, GetVmIp, GetVmSshKey, VerifySshUserName, RunSSHAsync  |
 | (Exist)  | CorePostCmdMcisVm  | GetVmIp, GetVmSshKey, VerifySshUserName, RunSSH  |
