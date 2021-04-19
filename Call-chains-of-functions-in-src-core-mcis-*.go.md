@@ -1,4 +1,5 @@
 ### Note
+- Below contents are partially outdated; `LowerizeAndCheck*` functions are separated into two functions - `ToLower` and `Check*`.
 - 2021-04-19: Below contents are partially outdated by PR [#468 (Cleanup duplicated codes in control.go)](https://github.com/cloud-barista/cb-tumblebug/pull/468). 
 
 ---
