@@ -1,3 +1,8 @@
+### Note
+- 2021-04-19: Below contents are partially outdated by PR [#468 (Cleanup duplicated codes in control.go)](https://github.com/cloud-barista/cb-tumblebug/pull/468). 
+
+---
+
 https://github.com/cloud-barista/cb-tumblebug/blob/master/src/core/mcis/control.go
 
 | REST / gRPC function | Wrapper function | Core function |
