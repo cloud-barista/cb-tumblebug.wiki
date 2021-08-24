@@ -24,6 +24,10 @@ Tested on: Ubuntu 18.04.5 LTS
   ```
   cd $HOME/go/src/github.com/cloud-barista/cb-tumblebug/conf; source ./setup.env
   ```
+  Source `setPublicIP.sh` if you want to open outside access (by public IP) to Swagger API Dashboard. (optional)
+  ```
+  cd $HOME/go/src/github.com/cloud-barista/cb-tumblebug/assets/scripts; source ./setPublicIP.sh
+  ```
 
 - **start CB-Tumblebug Server**
   ```
