@@ -39,3 +39,4 @@ cb-tumblebug/tree/main/src/api/rest/docs 에 다음 파일들의 변경 사항 �
 
 참고: https://github.com/cloud-barista/cb-tumblebug/tree/main/src/api/rest/docs
 
+별도의 커밋으로 PR에 포함.
