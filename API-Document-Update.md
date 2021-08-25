@@ -27,7 +27,7 @@ make swag
 ```
 또는
 ```
-swag init
+${HOME}/go/bin/swag init
 ```
 
 3. 결과를 확인하고 PR에 포함
