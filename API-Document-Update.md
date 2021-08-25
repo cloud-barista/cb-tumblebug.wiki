@@ -8,18 +8,18 @@ CB-TB는 Swagger를 통해서 소스코드를 기반으로 [API 문서](https://
 
 API를 변경하는 경우, 아래 절차에 따라서 API 문서 (Swagger API 형태) 업데이트가 필요.
 
-1. swag 환경 구성
+### 1. swag 환경 구성
 
 Download Swag for Go by using
 ```
 go get github.com/swaggo/swag/cmd/swag
 ```
 
-2. 소스코드에 API 관련 코멘트 입력
+### 2. 소스코드에 API 관련 코멘트 입력
 
 [코멘트 입력 포멧](https://github.com/swaggo/swag#declarative-comments-format) 및 기존 API 코멘트를 예시로 참고하여 코멘트 수정
 
-3. swag init 을 통해 API 문서 자동 생성
+### 3. swag init 을 통해 API 문서 자동 생성
 
 cb-tumblebug/src 이동하여 아래 커맨드 실행
 ```
@@ -30,7 +30,8 @@ make swag
 ${HOME}/go/bin/swag init
 ```
 
-3. 결과를 확인하고 PR에 포함
+### 4. 결과를 확인하고 PR에 포함
+
 cb-tumblebug/tree/main/src/api/rest/docs 에 다음 파일들의 변경 사항 확인
 - `docs.go`
 - `swagger.json`
