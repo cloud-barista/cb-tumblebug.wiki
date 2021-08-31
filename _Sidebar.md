@@ -27,6 +27,7 @@
   * [CB-Tumblebug Features](CB-Tumblebug-Features)
 * Developer Guide
   * [Development reference and Contributor WANTED!!](Development-reference-and-Contributor-WANTED!!)
+  * [Coding Convention](Coding-Convention)
   * [API Document Update](API-Document-Update)
 * Test Reports
   * [WIP]()
