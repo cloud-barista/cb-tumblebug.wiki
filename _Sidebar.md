@@ -26,7 +26,7 @@
   * [CB-Tumblebug Architecture](CB-Tumblebug-Architecture)
   * [CB-Tumblebug Features](CB-Tumblebug-Features)
 * Developer Guide
-  * [Development reference and Contributor WANTED!!](Development-reference-and-Contributor-WANTED!!)
+  * [Basic testing guide before PR (WIP)](Basic-testing-guide-before-a-contribution)
   * [Coding Convention](Coding-Convention)
   * [API Document Update](API-Document-Update)
 * Test Reports
