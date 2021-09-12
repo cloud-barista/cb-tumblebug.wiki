@@ -3,7 +3,7 @@
 
 CB-TB는 Swagger를 통해서 소스코드를 기반으로 [API 문서](https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml)를 자동 생성함.
 
-참고: [echo-swagger](https://github.com/swaggo/echo-swagger
+참고: [echo-swagger](https://github.com/swaggo/echo-swagger)
 참고: [swag cli](https://github.com/swaggo/swag#swag-cli)
 
 API를 변경하는 경우, 아래 절차에 따라서 API 문서 (Swagger API 형태) 업데이트가 필요.
