@@ -26,7 +26,7 @@
   * [CB-Tumblebug Architecture](CB-Tumblebug-Architecture)
   * [CB-Tumblebug Features](CB-Tumblebug-Features)
 * Developer Guide
-  * [Basic testing guide before PR (WIP)](Basic-testing-guide-before-a-contribution)
+  * [Basic testing guide before PR](Basic-testing-guide-before-a-contribution)
   * [Coding Convention](Coding-Convention)
   * [API Document Update](API-Document-Update)
   * [Enable `gofmt -s` (simplify) flag on gopls enabled VScode](https://github.com/cloud-barista/cb-tumblebug/wiki/Enable-%60gofmt--s%60-(simplify)-flag-on-gopls-enabled-VScode)
