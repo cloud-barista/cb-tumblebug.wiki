@@ -25,6 +25,7 @@
   * [CB-Tumblebug Overview](CB-Tumblebug-Overview)
   * [CB-Tumblebug Architecture](CB-Tumblebug-Architecture)
   * [CB-Tumblebug Features](CB-Tumblebug-Features)
+  * [CB-Tumblebug Operation Sequence (UML)](https://github.com/cloud-barista/cb-tumblebug/tree/main/docs/designUML)
 * Developer Guide
   * [Basic testing guide before PR](Basic-testing-guide-before-a-contribution)
   * [Coding Convention](Coding-Convention)
