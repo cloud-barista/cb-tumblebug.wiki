@@ -1,6 +1,10 @@
+
+
+[A step by step guide to creating credentials of each cloud service provider](https://github.com/cloud-barista/cb-coffeehouse/wiki/A-step-by-step-guide-to-creating-credentials-of-each-cloud-service-provider)
+
 #### `credentials.conf` 준비
-`cb-tumblebug/src/testclient/scripts/credentials.conf.example` 파일을
-`cb-tumblebug/src/testclient/scripts/credentials.conf` 로 복사
+`conf/template.credentials.conf` 예시 템플릿 파일을
+`conf/credentials.conf` 로 복사하여 정보 등록
 
 
 
