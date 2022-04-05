@@ -40,3 +40,9 @@ cb-tumblebug/tree/main/src/api/rest/docs 에 다음 파일들의 변경 사항 �
 참고: https://github.com/cloud-barista/cb-tumblebug/tree/main/src/api/rest/docs
 
 별도의 커밋으로 PR에 포함.
+
+단, 현재 
+
+https://github.com/cloud-barista/cb-tumblebug/blob/main/.github/workflows/make-swagger.yaml 워크플로우를 통해서
+
+자동으로 API 문서 업데이트 PR이 생성되므로, 업데이트된 API 문서를 PR에 꼭 첨부할 필요는 없음.
