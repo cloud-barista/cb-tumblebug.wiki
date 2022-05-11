@@ -1,5 +1,7 @@
 ## 기능 개요
 
+문서 작성 기준 버전: https://github.com/cloud-barista/cb-tumblebug/releases/tag/v0.5.4
+
 CB-TB에 의해서 생성된 자원이 아닌, 사용자가 CSP의 인터페이스를 이용하여 직접 생성한 자원들을
 
 CB-TB의 자원(오브젝트)으로 등록하여, CB-TB가 제어할 수 있도록 하는 등록 기능
