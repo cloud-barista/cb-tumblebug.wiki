@@ -19,19 +19,21 @@ CB-TB의 자원(오브젝트)으로 등록하여, CB-TB가 제어할 수 있도�
 ## 기능 관련 API
 
 ### inspectResources
-CB-TB, CSP, CB-Spider에 등록되어 있는 자원 현황을 분석 (단일 connection에 대해서 처리)
+- CB-TB, CSP, CB-Spider에 등록되어 있는 자원 현황을 분석 (단일 connection에 대해서 처리)
 - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BAdmin%5D%20System%20management/post_inspectResources
 
 ### inspectResourcesOverview
-CB-TB, CSP, CB-Spider에 등록되어 있는 자원 현황을 분석 (모든 connection에 대해서 overview)
+- CB-TB, CSP, CB-Spider에 등록되어 있는 자원 현황을 분석 (모든 connection에 대해서 overview)
 - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BAdmin%5D%20System%20management/get_inspectResourcesOverview
 
 ### registerCspResources
-CSP에만 등록되어 있고 CB-TB에는 등록되지 않는 자원을 파악하여 자원 등록 (단일 connection에 대해서 처리)
+- CSP에만 등록되어 있고 CB-TB에는 등록되지 않는 자원을 파악하여 자원 등록 (단일 connection에 대해서 처리)
+- inspectResources를 통해서 CSP에만 있는 자원을 파악 후, vNet, Subnet, SG, SSHKey, VM를 순서대로 등록 (단일 connection에 대해서 처리)
 - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BAdmin%5D%20System%20management/post_registerCspResources
 
 ### registerCspResourcesAll
-CSP에만 등록되어 있고 CB-TB에는 등록되지 않는 자원을 파악하여 자원 등록 (모든 connection에 대해서 overview)
+- CSP에만 등록되어 있고 CB-TB에는 등록되지 않는 자원을 파악하여 자원 등록 (모든 connection에 대해서 overview)
+- inspectResources를 통해서 CSP에만 있는 자원을 파악 후, vNet, Subnet, SG, SSHKey, VM를 순서대로 등록 (모든 connection에 대해서 병렬 수행)
 - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BAdmin%5D%20System%20management/post_registerCspResourcesAll
 
 ## 개발 현황
