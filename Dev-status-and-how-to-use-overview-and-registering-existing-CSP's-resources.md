@@ -47,3 +47,5 @@ CSP에만 등록되어 있고 CB-TB에는 등록되지 않는 자원을 파악�
  - 등록 실패하는 항목들 있으며 분석 필요
  - 현재 CB-TB의 시험도구들이 CSP의 여러 credential을 단위로 처리하기 어려운 구조
 
+
+![image](https://user-images.githubusercontent.com/5966944/167760429-0f2e94d1-437e-4e53-beb6-0b994e061541.png)
