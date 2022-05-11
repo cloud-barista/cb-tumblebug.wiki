@@ -19,7 +19,7 @@ CB-TB의 자원(오브젝트)으로 등록하여, CB-TB가 제어할 수 있도�
 ## 기능 관련 API
 
 ### inspectResources
-- CB-TB, CSP, CB-Spider에 등록되어 있는 자원 현황을 분석 (단일 connection에 대해서 처리)
+- CB-TB, CSP, CB-Spider에 등록되어 있는 자원 현황을 분석 (단일 connection에 대해서 처리, 단일 resourceType을 지정)
 - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BAdmin%5D%20System%20management/post_inspectResources
 
 <details><summary>입력 예시</summary><p>
