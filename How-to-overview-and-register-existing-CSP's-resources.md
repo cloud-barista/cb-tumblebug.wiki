@@ -706,7 +706,8 @@ CB-TB의 자원(오브젝트)으로 등록하여, CB-TB가 제어할 수 있도�
 
 ### registerCspResources
 - CSP에만 등록되어 있고 CB-TB에는 등록되지 않는 자원을 파악하여 자원 등록 (단일 connection에 대해서 처리)
-- inspectResources를 통해서 CSP에만 있는 자원을 파악 후, vNet, Subnet, SG, SSHKey, VM를 순서대로 등록 (단일 connection에 대해서 처리)
+  - inspectResources를 통해서 CSP에만 있는 자원을 파악 후, vNet, Subnet, SG, SSHKey, VM를 순서대로 등록 (단일 connection에 대해서 처리)
+  - 모든 VM은 mcisName으로 지정된 mcis에 포함
 - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BAdmin%5D%20System%20management/post_registerCspResources
 
 <details><summary>입력 예시</summary><p>
@@ -747,7 +748,8 @@ CB-TB의 자원(오브젝트)으로 등록하여, CB-TB가 제어할 수 있도�
 
 ### registerCspResourcesAll
 - CSP에만 등록되어 있고 CB-TB에는 등록되지 않는 자원을 파악하여 자원 등록 (모든 connection에 대해서 overview)
-- inspectResources를 통해서 CSP에만 있는 자원을 파악 후, vNet, Subnet, SG, SSHKey, VM를 순서대로 등록 (모든 connection에 대해서 병렬 수행)
+  - inspectResources를 통해서 CSP에만 있는 자원을 파악 후, vNet, Subnet, SG, SSHKey, VM를 순서대로 등록 (모든 connection에 대해서 병렬 수행)
+  - 모든 VM은 mcisName으로 지정된 명칭의 mcis의 명칭 prefix로 활용하고, 자동으로 connection 명칭을 추가하여, 다중 mcis를 생성.
 - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BAdmin%5D%20System%20management/post_registerCspResourcesAll
 
 <details><summary>입력 예시</summary><p>
@@ -1075,124 +1077,7 @@ CB-TB의 자원(오브젝트)으로 등록하여, CB-TB가 제어할 수 있도�
           "sshKey: aws-ap-northeast-3-e1-aws-ap-c6au8ul434207t772jr0"
         ]
       }
-    },
-    {
-      "connectionName": "aws-ap-south-1",
-      "systemMessage": "",
-      "elapsedTime": 1008,
-      "registerationOverview": {
-        "vNet": 12,
-        "securityGroup": 19,
-        "sshKey": 6,
-        "vm": 0,
-        "failed": 0
-      },
-      "registerationOutputs": {
-        "output": [
-          "vNet: aws-ap-south-1-vpc-08aa59286ec8a2e14",
-          "vNet: aws-ap-south-1-vpc-056b88dcb156a99ae",
-          "vNet: aws-ap-south-1-vpc-091314877113d5241",
-          "vNet: aws-ap-south-1-vpc-013f9340e12d83df4",
-          "vNet: aws-ap-south-1-vpc-03c33ab81cc2f5b75",
-          "vNet: aws-ap-south-1-vpc-00380b63192395b59",
-          "vNet: aws-ap-south-1-vpc-0f0332cfcf271e272",
-          "vNet: aws-ap-south-1-vpc-012e028a7554fffd3",
-          "vNet: aws-ap-south-1-vpc-04dd6efad93e23c5f",
-          "vNet: aws-ap-south-1-vpc-0fa475bbada93761c",
-          "vNet: aws-ap-south-1-vpc-0c170475a7f5c4b96",
-          "vNet: aws-ap-south-1-vpc-f90e2e91",
-          "securityGroup: aws-ap-south-1-sg-002bf812caddad853",
-          "securityGroup: aws-ap-south-1-sg-0175960ea27c10ecc",
-          "securityGroup: aws-ap-south-1-sg-01d2d17032f77f8cb",
-          "securityGroup: aws-ap-south-1-sg-02293929a97fe5150",
-          "securityGroup: aws-ap-south-1-sg-03c82e324ba3eef36",
-          "securityGroup: aws-ap-south-1-sg-046120fdcc6539e8f",
-          "securityGroup: aws-ap-south-1-sg-04996377226d0fc62",
-          "securityGroup: aws-ap-south-1-sg-04e10aaa0a5be0dab",
-          "securityGroup: aws-ap-south-1-sg-0601ad0f288ce64c2",
-          "securityGroup: aws-ap-south-1-sg-06d269a86a6dbe01c",
-          "securityGroup: aws-ap-south-1-sg-077b50dfcd29576c1",
-          "securityGroup: aws-ap-south-1-sg-081120e1633fc2bc5",
-          "securityGroup: aws-ap-south-1-sg-0904e78f555a11500",
-          "securityGroup: aws-ap-south-1-sg-0a0b41bb153c10d92",
-          "securityGroup: aws-ap-south-1-sg-0c88e6b3995ba8fbd",
-          "securityGroup: aws-ap-south-1-sg-0d1f569b45833a25c",
-          "securityGroup: aws-ap-south-1-sg-0d3529c78469663e5",
-          "securityGroup: aws-ap-south-1-sg-0d8f8ad0ac6829ecd",
-          "securityGroup: aws-ap-south-1-sg-9d0bd0f0",
-          "sshKey: aws-ap-south-1-aws-ap-south-1-ssh-key1",
-          "sshKey: aws-ap-south-1-aws-ap-south-1",
-          "sshKey: aws-ap-south-1-aws-ap-south-1-game04",
-          "sshKey: aws-ap-south-1-e1-aws-ap-c5psbf543424jhjo39i0",
-          "sshKey: aws-ap-south-1-e1-aws-ap-c6au8od434207t772jh0",
-          "sshKey: aws-ap-south-1-powerkim-mumbai"
-        ]
-      }
     },...
-    {
-      "connectionName": "gcp-europe-west2",
-      "systemMessage": "",
-      "elapsedTime": 399,
-      "registerationOverview": {
-        "vNet": 1,
-        "securityGroup": 15,
-        "sshKey": 0,
-        "vm": 0,
-        "failed": 0
-      },
-      "registerationOutputs": {
-        "output": [
-          "vNet: gcp-europe-west2-default",
-          "securityGroup: gcp-europe-west2-default-allow-icmp",
-          "securityGroup: gcp-europe-west2-default-allow-internal",
-          "securityGroup: gcp-europe-west2-default-allow-rdp",
-          "securityGroup: gcp-europe-west2-default-allow-ssh",
-          "securityGroup: gcp-europe-west2-http-port",
-          "securityGroup: gcp-europe-west2-open-all-sean-oh",
-          "securityGroup: gcp-europe-west2-tcp-2019",
-          "securityGroup: gcp-europe-west2-tcp-443",
-          "securityGroup: gcp-europe-west2-tcp-4789",
-          "securityGroup: gcp-europe-west2-tcp-5000",
-          "securityGroup: gcp-europe-west2-tcp-5044",
-          "securityGroup: gcp-europe-west2-tcp-80",
-          "securityGroup: gcp-europe-west2-tcp-8080",
-          "securityGroup: gcp-europe-west2-tcp-8192",
-          "securityGroup: gcp-europe-west2-tcp-9200"
-        ]
-      }
-    },
-    {
-      "connectionName": "gcp-europe-west3",
-      "systemMessage": "",
-      "elapsedTime": 402,
-      "registerationOverview": {
-        "vNet": 1,
-        "securityGroup": 15,
-        "sshKey": 0,
-        "vm": 0,
-        "failed": 0
-      },
-      "registerationOutputs": {
-        "output": [
-          "vNet: gcp-europe-west3-default",
-          "securityGroup: gcp-europe-west3-default-allow-icmp",
-          "securityGroup: gcp-europe-west3-default-allow-internal",
-          "securityGroup: gcp-europe-west3-default-allow-rdp",
-          "securityGroup: gcp-europe-west3-default-allow-ssh",
-          "securityGroup: gcp-europe-west3-http-port",
-          "securityGroup: gcp-europe-west3-open-all-sean-oh",
-          "securityGroup: gcp-europe-west3-tcp-2019",
-          "securityGroup: gcp-europe-west3-tcp-443",
-          "securityGroup: gcp-europe-west3-tcp-4789",
-          "securityGroup: gcp-europe-west3-tcp-5000",
-          "securityGroup: gcp-europe-west3-tcp-5044",
-          "securityGroup: gcp-europe-west3-tcp-80",
-          "securityGroup: gcp-europe-west3-tcp-8080",
-          "securityGroup: gcp-europe-west3-tcp-8192",
-          "securityGroup: gcp-europe-west3-tcp-9200"
-        ]
-      }
-    },
     {
       "connectionName": "gcp-europe-west4",
       "systemMessage": "",
@@ -1365,82 +1250,7 @@ CB-TB의 자원(오브젝트)으로 등록하여, CB-TB가 제어할 수 있도�
       "registerationOutputs": {
         "output": null
       }
-    },
-    {
-      "connectionName": "ncp-us-western",
-      "systemMessage": "{\"message\":\"NCP is not supported static Cloud Driver!!\"}\n//{\"message\":\"NCP is not supported static Cloud Driver!!\"}\n//{\"message\":\"NCP is not supported static Cloud Driver!!\"}\n",
-      "elapsedTime": 0,
-      "registerationOverview": {
-        "vNet": 0,
-        "securityGroup": 0,
-        "sshKey": 0,
-        "vm": 0,
-        "failed": 0
-      },
-      "registerationOutputs": {
-        "output": null
-      }
-    },
-    {
-      "connectionName": "openstack-region01",
-      "systemMessage": "{\"message\":\"cloudtwin-credential01: does not exist!\"}\n//{\"message\":\"cloudtwin-credential01: does not exist!\"}\n//{\"message\":\"cloudtwin-credential01: does not exist!\"}\n",
-      "elapsedTime": 0,
-      "registerationOverview": {
-        "vNet": 0,
-        "securityGroup": 0,
-        "sshKey": 0,
-        "vm": 0,
-        "failed": 0
-      },
-      "registerationOutputs": {
-        "output": null
-      }
-    },
-    {
-      "connectionName": "tencent-ap-bangkok",
-      "systemMessage": "",
-      "elapsedTime": 5,
-      "registerationOverview": {
-        "vNet": 0,
-        "securityGroup": 0,
-        "sshKey": 0,
-        "vm": 0,
-        "failed": 0
-      },
-      "registerationOutputs": {
-        "output": null
-      }
-    },
-    {
-      "connectionName": "tencent-ap-beijing",
-      "systemMessage": "",
-      "elapsedTime": 1,
-      "registerationOverview": {
-        "vNet": 0,
-        "securityGroup": 0,
-        "sshKey": 0,
-        "vm": 0,
-        "failed": 0
-      },
-      "registerationOutputs": {
-        "output": null
-      }
-    },
-    {
-      "connectionName": "tencent-ap-chengdu",
-      "systemMessage": "",
-      "elapsedTime": 2,
-      "registerationOverview": {
-        "vNet": 0,
-        "securityGroup": 0,
-        "sshKey": 0,
-        "vm": 0,
-        "failed": 0
-      },
-      "registerationOutputs": {
-        "output": null
-      }
-    },
+    },...
     {
       "connectionName": "tencent-ap-chongqing",
       "systemMessage": "",
