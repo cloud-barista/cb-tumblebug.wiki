@@ -11,6 +11,7 @@
   * [Features & Usages](features-and-usages)
   * [How to get CSP Credentials](How-to-get-CSP-Credentials)
   * [CB-Tumblebug Server Configurations]()
+  * [Register existing CSP resources to CB-TB](Dev-status-and-how-to-use-overview-and-registering-existing-CSP's-resources)
 * [User Interface](CB-Tumblebug-User-Interface)
   * CLI Tool Guide
     * [CLI Command Specs](CLI-Command-Specs)
