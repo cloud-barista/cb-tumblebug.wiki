@@ -1,5 +1,5 @@
 ## Table of contents
-* [Overview](Home)
+* [Overview](https://github.com/cloud-barista/cb-tumblebug/wiki/CB-Tumblebug-Overview)
 * [Supported CSPs](Supported-CSPs)
 * [Supported Resources](Supported-Compute-Infrastructure-Resources)
 * [Username of created VMs](Username-of-created-VMs)
