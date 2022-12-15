@@ -12,16 +12,15 @@
 * Install & Start Guide
   * [Quick Start Guide](Quick-Start-Guide)
   * [Docker-based Start Guide](Docker-based-Start-Guide)
-* [User Interface](CB-Tumblebug-User-Interface)
+* User Interface
+  * [API overview](CB-Tumblebug-User-Interface)
+  * REST API Guide
+    * [REST API Specs](REST-API-Specs)
+    * [REST API Examples](REST-API-Examples)
   * CLI Tool Guide
     * [CLI Command Specs](CLI-Command-Specs)
     * [CLI Tool Install Guide](CLI-Tool-Install-Guide)
     * [CLI Examples](CLI-Examples)
-  * REST API Guide
-    * [REST API Specs](REST-API-Specs)
-    * [REST API Examples](REST-API-Examples)
-  * Go API Guide
-    * [Go API Examples](Go-API-Examples)
 * Developer Guide
   * [Basic testing guide before PR](Basic-testing-guide-before-a-contribution)
   * [Coding Convention](Coding-Convention)
