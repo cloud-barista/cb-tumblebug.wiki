@@ -3,7 +3,7 @@
   * [Quick Start Guide](Quick-Start-Guide)
   * [Docker-based Start Guide](Docker-based-Start-Guide)
 * Features & Usage
-  * [Features & Usages](features-and-usages)
+  * [Features & Usages](https://github.com/cloud-barista/cb-tumblebug/blob/main/README.md#cb-tumblebug-%EA%B8%B0%EB%8A%A5-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
   * [How to get CSP Credentials](How-to-get-CSP-Credentials)
   * [CB-Tumblebug Server Configurations]()
   * [Register existing CSP resources to CB-TB](How-to-overview-and-register-existing-CSP's-resources)
