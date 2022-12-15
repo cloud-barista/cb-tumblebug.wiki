@@ -1,9 +1,5 @@
 ## Table of contents
 * [Overview](https://github.com/cloud-barista/cb-tumblebug/wiki/CB-Tumblebug-Overview)
-* [Supported CSPs](https://github.com/cloud-barista/cb-tumblebug/discussions/429)
-* [Supported Resources](Supported-Compute-Infrastructure-Resources)
-* [Username of created VMs](Username-of-created-VMs)
-* [Tutorials]()
 * Install & Start Guide
   * [Quick Start Guide](Quick-Start-Guide)
   * [Docker-based Start Guide](Docker-based-Start-Guide)
@@ -26,6 +22,7 @@
   * [CB-Tumblebug Overview](CB-Tumblebug-Overview)
   * [CB-Tumblebug Architecture](CB-Tumblebug-Architecture)
   * [CB-Tumblebug Features](CB-Tumblebug-Features)
+    * [Supported CSPs](https://github.com/cloud-barista/cb-tumblebug/discussions/429)
   * [CB-Tumblebug Operation Sequence (UML)](https://github.com/cloud-barista/cb-tumblebug/tree/main/docs/designUML)
 * Developer Guide
   * [Basic testing guide before PR](Basic-testing-guide-before-a-contribution)
