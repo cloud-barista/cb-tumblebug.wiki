@@ -6,8 +6,8 @@
   * [CB-Tumblebug Operation Sequence (UML)](https://github.com/cloud-barista/cb-tumblebug/tree/main/docs/designUML)
 * Features & Usage
   * [Features & Usages](https://github.com/cloud-barista/cb-tumblebug/blob/main/README.md#cb-tumblebug-%EA%B8%B0%EB%8A%A5-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
-  * [How to get CSP Credentials](How-to-get-CSP-Credentials)
-  * [CB-Tumblebug Server Configurations]()
+  * [How to get CSP Credentials](https://github.com/cloud-barista/cb-tumblebug/wiki/How-to-get-public-cloud-credentials)
+  * [CB-Tumblebug Server Configurations](https://github.com/cloud-barista/cb-tumblebug#3-cb-tumblebug-%EC%8B%A4%ED%96%89)
   * [Register existing CSP resources to CB-TB](How-to-overview-and-register-existing-CSP's-resources)
 * Install & Start Guide
   * [Quick Start Guide](Quick-Start-Guide)
@@ -22,8 +22,4 @@
   * [API Document Update](API-Document-Update)
   * [Enable `gofmt -s` (simplify) flag on gopls enabled VScode](https://github.com/cloud-barista/cb-tumblebug/wiki/Enable-%60gofmt--s%60-(simplify)-flag-on-gopls-enabled-VScode)
 * Test Reports
-  * [WIP]()
-* [History](CB-Tumblebug-History)
-***
-* How to ...
-  * [WIP]()
+  * [Integration test result](https://github.com/cloud-barista/cb-tumblebug/discussions/969)
