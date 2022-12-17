@@ -14,13 +14,8 @@
   * [Docker-based Start Guide](Docker-based-Start-Guide)
 * User Interface
   * [API overview](CB-Tumblebug-User-Interface)
-  * REST API Guide
-    * [REST API Specs](REST-API-Specs)
-    * [REST API Examples](REST-API-Examples)
-  * CLI Tool Guide
-    * [CLI Command Specs](CLI-Command-Specs)
-    * [CLI Tool Install Guide](CLI-Tool-Install-Guide)
-    * [CLI Examples](CLI-Examples)
+  * [REST API and Examples](https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml)
+  * [CLI Command](https://github.com/cloud-barista/cb-tumblebug/tree/main/src/api/grpc/cbadm/cmd)
 * Developer Guide
   * [Basic testing guide before PR](Basic-testing-guide-before-a-contribution)
   * [Coding Convention](Coding-Convention)
