@@ -1,13 +1,18 @@
 ## Table of contents
 * Design
   * [CB-Tumblebug Architecture](CB-Tumblebug-Architecture)
-  * [CB-Tumblebug Features](CB-Tumblebug-Features)
+  * [CB-Tumblebug Feature Overview](CB-Tumblebug-Features)
     * [Supported CSPs](https://github.com/cloud-barista/cb-tumblebug/discussions/429)
+    * [SubGroup concept in MCIS](https://github.com/cloud-barista/cb-tumblebug/discussions/1226)
   * [CB-Tumblebug Operation Sequence (UML)](https://github.com/cloud-barista/cb-tumblebug/tree/main/docs/designUML)
 * Features & Usage
-  * [Features & Usages](https://github.com/cloud-barista/cb-tumblebug/blob/main/README.md#cb-tumblebug-%EA%B8%B0%EB%8A%A5-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
+  * [Basic Usage](https://github.com/cloud-barista/cb-tumblebug/blob/main/README.md#cb-tumblebug-%EA%B8%B0%EB%8A%A5-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
   * [How to get CSP Credentials](https://github.com/cloud-barista/cb-tumblebug/wiki/How-to-get-public-cloud-credentials)
-  * [CB-Tumblebug Server Configurations](https://github.com/cloud-barista/cb-tumblebug#3-cb-tumblebug-%EC%8B%A4%ED%96%89)
+  * [MCIS recommendation](https://github.com/cloud-barista/cb-tumblebug/discussions/1234)
+  * [MCIS dataDisk](https://github.com/cloud-barista/cb-tumblebug/discussions/1229)
+  * [MCIS Snapshot and Custom Image](https://github.com/cloud-barista/cb-tumblebug/discussions/1231)
+  * [MCIS Global and Regional NLB](https://github.com/cloud-barista/cb-tumblebug/discussions/1227)
+  * [Register existing CSP resources to CB-TB](How-to-overview-and-register-existing-CSP's-resources)
   * [Register existing CSP resources to CB-TB](How-to-overview-and-register-existing-CSP's-resources)
 * Install & Start Guide
   * [Quick Start Guide](Quick-Start-Guide)
