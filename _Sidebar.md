@@ -3,13 +3,13 @@
   * [CB-Tumblebug Architecture](CB-Tumblebug-Architecture)
   * [CB-Tumblebug Feature Overview](CB-Tumblebug-Features)
     * [Supported CSPs](https://github.com/cloud-barista/cb-tumblebug/discussions/429)
-    * [SubGroup concept in MCIS](https://github.com/cloud-barista/cb-tumblebug/discussions/1226)
+    * [SubGroup Concept in MCIS](https://github.com/cloud-barista/cb-tumblebug/discussions/1226)
   * [CB-Tumblebug Operation Sequence (UML)](https://github.com/cloud-barista/cb-tumblebug/tree/main/docs/designUML)
 * Features & Usage
   * [Basic Usage](https://github.com/cloud-barista/cb-tumblebug/blob/main/README.md#cb-tumblebug-%EA%B8%B0%EB%8A%A5-%EC%82%AC%EC%9A%A9-%EB%B0%A9%EB%B2%95)
-  * [How to get CSP Credentials](https://github.com/cloud-barista/cb-tumblebug/wiki/How-to-get-public-cloud-credentials)
-  * [MCIS recommendation](https://github.com/cloud-barista/cb-tumblebug/discussions/1234)
-  * [MCIS dataDisk](https://github.com/cloud-barista/cb-tumblebug/discussions/1229)
+  * [How to Get CSP Credentials](https://github.com/cloud-barista/cb-tumblebug/wiki/How-to-get-public-cloud-credentials)
+  * [MCIS Recommendation](https://github.com/cloud-barista/cb-tumblebug/discussions/1234)
+  * [MCIS DataDisk](https://github.com/cloud-barista/cb-tumblebug/discussions/1229)
   * [MCIS Snapshot and Custom Image](https://github.com/cloud-barista/cb-tumblebug/discussions/1231)
   * [MCIS Global and Regional NLB](https://github.com/cloud-barista/cb-tumblebug/discussions/1227)
   * [Register existing CSP resources to CB-TB](How-to-overview-and-register-existing-CSP's-resources)
@@ -28,3 +28,5 @@
   * [Enable `gofmt -s` (simplify) flag on gopls enabled VScode](https://github.com/cloud-barista/cb-tumblebug/wiki/Enable-%60gofmt--s%60-(simplify)-flag-on-gopls-enabled-VScode)
 * Test Reports
   * [Integration test result](https://github.com/cloud-barista/cb-tumblebug/discussions/969)
+  * [Debian 10 and monitoring test](https://github.com/cloud-barista/cb-tumblebug/discussions/1282)
+  * [Windows server 2012 R2 provisioning test](https://github.com/cloud-barista/cb-tumblebug/discussions/1283)
