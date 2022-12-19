@@ -12,7 +12,7 @@
   * [MCIS DataDisk](https://github.com/cloud-barista/cb-tumblebug/discussions/1229)
   * [MCIS Snapshot and Custom Image](https://github.com/cloud-barista/cb-tumblebug/discussions/1231)
   * [MCIS Global and Regional NLB](https://github.com/cloud-barista/cb-tumblebug/discussions/1227)
-  * [Register existing CSP resources to CB-TB](How-to-overview-and-register-existing-CSP's-resources)
+  * [How to Get SSH access of MCIS](https://github.com/cloud-barista/cb-tumblebug/discussions/1233)
   * [Register existing CSP resources to CB-TB](How-to-overview-and-register-existing-CSP's-resources)
 * Install & Start Guide
   * [Quick Start Guide](Quick-Start-Guide)
