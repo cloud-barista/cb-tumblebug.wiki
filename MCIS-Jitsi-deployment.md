@@ -29,7 +29,8 @@
   - `Start meeting` will create a new conference room
     ![image](https://user-images.githubusercontent.com/5966944/212045066-e1e18c82-5d13-438c-9e49-23b9654b6bbe.png)
   - The URL can be shared to invite your friends
-    ![image](https://user-images.githubusercontent.com/5966944/212045513-71a4f4be-4f92-4c53-a717-1de9b6e3ef15.png)
+    ![image](https://user-images.githubusercontent.com/5966944/212045772-271a65c0-cf01-4adf-8ccf-84f259d9573f.png)
+
 
 
 
