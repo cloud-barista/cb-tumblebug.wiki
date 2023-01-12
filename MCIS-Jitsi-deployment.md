@@ -27,6 +27,9 @@
   - Use any Web browser (allow camera and mic)
     ![image](https://user-images.githubusercontent.com/5966944/212044085-0f5b6e73-138a-47e0-b6bd-36f0612e8a59.png)
   - `Start meeting` will create a new conference room
-    ![image](https://user-images.githubusercontent.com/5966944/212044805-40049bbc-54ef-4991-a559-2a273553f6b0.png)
+    ![image](https://user-images.githubusercontent.com/5966944/212045066-e1e18c82-5d13-438c-9e49-23b9654b6bbe.png)
+  - The URL can be shared to invite your friends
+    ![image](https://user-images.githubusercontent.com/5966944/212045513-71a4f4be-4f92-4c53-a717-1de9b6e3ef15.png)
+
 
 
