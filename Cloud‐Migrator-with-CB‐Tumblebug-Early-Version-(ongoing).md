@@ -36,7 +36,7 @@
 ![image](https://github.com/cloud-barista/cb-tumblebug/assets/5966944/48117865-ac19-477b-8fea-72f0bf6b859c)
 
 
-# Support for the Cloud-Migrator Platform through the CB-Tumblebug Framework
+# Supports from CB-Tumblebug for Cloud-Migrator
 
 ### [Overview]
 - #### Provides a unified deployment of multi-cloud resources and services to establish an appropriate target computing environment.
