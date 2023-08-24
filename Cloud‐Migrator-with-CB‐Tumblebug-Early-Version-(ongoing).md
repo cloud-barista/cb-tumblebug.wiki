@@ -43,19 +43,11 @@
 - #### Supports accessibility to deployed target computing environment.
 - #### Supports controls to deployed target computing environment. (suspend, resume, terminate, and so on. for migration progress)
 
-### [Candidate Clouds]
+### Supported Clouds for this pre-release (from the CB-Spider capability)
 
-- List
   | CSP
   -- | --
   1 | AWS
-  2 | GCP
+  2 | Azure
   3 | Alibaba
-  4 | Tencent
-  5 | Azure
-  6 | VMWare or Kakao
-  7 | OpenStack
-  8 | NCP Classic, NCP VPC
-  9 | NHN
-  10 | KT Classic, KT VPC
-  11 | IBM-VPC (to be determined later)
+  4 | ...
