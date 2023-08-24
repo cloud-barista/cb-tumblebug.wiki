@@ -43,30 +43,6 @@
 - #### Supports accessibility to deployed target computing environment.
 - #### Supports controls to deployed target computing environment. (suspend, resume, terminate, and so on. for migration progress)
 
-<br>
-
-### [Features]
-- #### Provides various user interfaces
-  - #### REST API, CLI, Web
-- #### Offers integrated registration and management of multi-cloud connection information
-  - #### Information on cloud drivers, credential information, etc.
-
-- #### Provides multi-cloud catalog information
-  - #### Catalog information of resources and services provided by the framework
-  - #### VPC, VM, MariaDB, and other available service information
-- #### Offers multi-cloud meta information
-  - #### Information required for resource and service requests
-  - #### Public image information, VM Spec information, price information, etc.
-- #### Provides multi-cloud operational support information
-  - #### Information required for resource and service operation
-  - #### Cost information, monitoring information, event information, etc.
-- #### Deployment and control of multi-cloud virtual machine infrastructure
-- #### Deployment and control of multi-cloud container infrastructure (Kubernetes)
-- #### Deployment and control of multi-cloud managed middleware
-- #### Provides a Mock driver for quick development and convenient testing environment
-
-<br>
-
 ### [Candidate Clouds]
 
 - List
@@ -83,27 +59,3 @@
   9 | NHN
   10 | KT Classic, KT VPC
   11 | IBM-VPC (to be determined later)
-
-<br>
-
-### [Candidate Resources/Services]
-
-- List
-
-  Category | Resources and Services
-  -- | --
-  Catalog Information | CB-Tumblebug Service Catalog
-  Meta Information | Public Image, VM Spec, Price, etc.
-  Operational Support Information | Monitoring, Event/Alarm, Cost, etc.
-  Network | VPC/Subnet, Security Group, Public IP, Gateway, VPN, NLB, ALB, etc.
-  VM Infrastructure | VM, Keypair, Disk, Snapshot, etc.
-  Container Infrastructure | Kubernetes
-  Managed Middleware | FS, DBMS, MQ, etc.
-  
-  &nbsp;&nbsp;※ Notice: The classification of resources and services can be redefined
-
-<br>
-
----
-
-## Early Release Information
