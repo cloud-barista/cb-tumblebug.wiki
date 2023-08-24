@@ -1,6 +1,6 @@
 # Cloud‐Migrator with CB‐Tumblebug Early Version
 
-### [Name/Development Approach]
+### Name and Development Approach
 - #### Official Name: Sub-framework for Target Cloud Infrastructure Deployment and Control
 - #### Codename: CB-Tumblebug
 - #### Development Approach: CB-Tumblebug enhancement and support for Migration feature expansion
@@ -8,7 +8,7 @@
 
 <br>
 
-### [Cloud-Migrator Platform Overview]
+### Cloud-Migrator Platform Overview
 - #### Cloud-Barista provides common functions necessary for multi-cloud services as a multi-cloud common platform
 - #### Cloud-Migrator is being developed as a specialized platform for cloud migration, a use case of Cloud-Barista
 - #### Cloud-Migrator supports migrating service environments (source environments) from on-premises or clouds to public cloud environments (target environments)
@@ -26,10 +26,10 @@
 
 ### [Relationship among Cloud-Migrator, Cloud-Barista & CB-Tumblebug]
 - #### Cloud-Migrator is being developed by extending and utilizing the common features of Cloud-Barista
-- #### The 'Target Computing Environment Configuration Deployment and Management Framework' consists of the following main sub-frameworks
-  - #### (1) 'Target Computing Infrastructure Deployment and Control Sub-framework'
-  - #### (2) 'Target Cloud Infrastructure Connection and Control Sub-framework'
-- #### (1) 'Target Computing Infrastructure Deployment and Control Sub-framework': CB-Tumblebug is expected to be developed with feature extension and utilization
+- #### The `Target Computing Environment Configuration Deployment and Management Framework` consists of the following main sub-frameworks
+  - #### (1) `Target Computing Infrastructure Deployment and Control Sub-framework`
+  - #### (2) `Target Cloud Infrastructure Connection and Control Sub-framework`
+- #### (1) `Target Computing Infrastructure Deployment and Control Sub-framework`: CB-Tumblebug is expected to be developed with feature extension and utilization
 
 <br>
 
@@ -50,15 +50,6 @@
   - #### REST API, CLI, Web
 - #### Offers integrated registration and management of multi-cloud connection information
   - #### Information on cloud drivers, credential information, etc.
-
-<br>
-
-<p align="center">
-<img width=400 src="https://github.com/cloud-barista/cb-tumblebug/assets/46367962/ad57cdea-73c9-4153-b9ac-7382bed0ffe2">
-<br>
-<b> < Overview of Information and Infrastructure Provided by CB-Tumblebug Framework > </b>
-</p>
-
 
 - #### Provides multi-cloud catalog information
   - #### Catalog information of resources and services provided by the framework
