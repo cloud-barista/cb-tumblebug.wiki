@@ -12,7 +12,7 @@ API를 변경하는 경우, 아래 절차에 따라서 API 문서 (Swagger API �
 
 Download Swag for Go by using
 ```
-go get github.com/swaggo/swag/cmd/swag
+go install github.com/swaggo/swag/cmd/swag
 ```
 
 ### 2. 소스코드에 API 관련 코멘트 입력
