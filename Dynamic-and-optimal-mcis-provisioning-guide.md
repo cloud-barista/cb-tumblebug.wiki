@@ -88,19 +88,11 @@ Spec과 Image 상호 관계가 추적되고 있지 않음. 추가 개선 필요.
 
 ```json
 {
-  "description": "Made in CB-TB",
-  "installMonAgent": "no",
-  "label": "DynamicVM",
-  "name": "mcis01",                                  //필수: MCIS 명칭(생성될 ID와 동일)
-  "systemLabel": "",
+  "name": "mcis01",
   "vm": [
     {
-      "commonImage": "ubuntu18.04",                  //필수: 이미지 닉네임(ID값 아님). 현재는 ubuntu 18.04 만 지원)
-      "commonSpec": "aws-ap-northeast-2-t2-small",   //필수: 최적 배치를 통해 얻은 spec 명칭을 지정
-      "description": "Description",
-      "label": "DynamicVM",
-      "name": "vm01",                                //옵션: 생략시 임의 지정
-      "vmGroupSize": "3"                             //옵션: 레플리카수
+      "commonImage": "aws+ap-northeast-2+ubuntu18.04",
+      "commonSpec": "aws+ap-northeast-2+t2.small"
     }
   ]
 }
