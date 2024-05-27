@@ -5,11 +5,11 @@ CB-TB에서는 MCIS를 구성하는 VM 서비스를 선정하기 위해서 최�
 1. VM 사양 기반 선정
 1. VM 가격 기반 선정
 1. VM 위치 기반 선정
-1. VM 성능 기반 선정
+1. VM 성능 기반 선정 (WIP: 현재 [cloudspec.svc](https://github.com/cloud-barista/cb-tumblebug/blob/main/assets/cloudspec.csv)에 evaluationScore01 항목으로만 동작함. Prime Number 계산 성능에 해당하지만, 정확하게 측정된 값은 아님)
    - CPU를 통한 계산 성능 (Prime Number 계산)
    - Memory 읽기 쓰기 성능
    - Disk 읽기 쓰기 성능
-   - DB 읽기 쓰기 트렌젝션 성능
+   - DB 읽기 쓰기 트랜잭션 성능
 1. ...
 
 ## 1 단계) 시스템 환경 설정
@@ -27,7 +27,6 @@ CB-TB에서는 MCIS를 구성하는 VM 서비스를 선정하기 위해서 최�
 
 ```note
 VM Image에 따라서 구동되지 않는 VM Spec이 있을 수 있으며, 
-현재는 주로 Ubuntu 18.04만 테스트하고 있으며 
 Spec과 Image 상호 관계가 추적되고 있지 않음. 추가 개선 필요.
 ```
 
@@ -52,7 +51,7 @@ Spec과 Image 상호 관계가 추적되고 있지 않음. 추가 개선 필요.
     ]
   },
   "limit": "5",                // 요청에 대한 응답은 VM Spec의 리스트로 구성되며, limit은 이 리스트의 개수를 제한함
-  "priority": {                // 필터링된 리스트를 소팅하는 조건
+  "priority": {                // 필터링된 리스트를 정렬하는 조건
     "policy": [
       {
         "metric": "location",  // `location`, `cost`, `performance` 로 지정 가능
@@ -64,7 +63,7 @@ Spec과 Image 상호 관계가 추적되고 있지 않음. 추가 개선 필요.
             ]
           }
         ],
-        "weight": "0.3"        // 다중 priority 정책이 정의된 경우 가중치 지정 가능. (현재는 사용되지 않음)
+        "weight": "0.3"        // 다중 priority 정책이 정의된 경우 가중치 지정 가능. (현재는 반영되지 않음)
       }
     ]
   }
@@ -73,10 +72,10 @@ Spec과 Image 상호 관계가 추적되고 있지 않음. 추가 개선 필요.
 
 ### 요청 방식 예시
 
-- 요청 URI: https://github.com/cloud-barista/cb-mapui/blob/master/index.js#L1314
-  - 위치 기반 배치: https://github.com/cloud-barista/cb-mapui/blob/master/index.js#L1316
-  - 가격 기반 배치: https://github.com/cloud-barista/cb-mapui/blob/master/index.js#L1366
-  - 컴퓨팅 성능 기반 배치: https://github.com/cloud-barista/cb-mapui/blob/master/index.js#L1408
+- 요청 URI: https://github.com/cloud-barista/cb-mapui/blob/main/index.js#L1173
+  - 위치 기반 배치: https://github.com/cloud-barista/cb-mapui/blob/main/index.js#L1200
+  - 가격 기반 배치: https://github.com/cloud-barista/cb-mapui/blob/main/index.js#L1205
+  - 컴퓨팅 성능 기반 배치: https://github.com/cloud-barista/cb-mapui/blob/main/index.js#L1209
 
 ## 동적 MCIS 프로비저닝
 
