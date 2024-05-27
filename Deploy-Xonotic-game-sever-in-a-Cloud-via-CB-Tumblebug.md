@@ -35,7 +35,7 @@ Installing Xonotic to MCIS...
 ### How to play game (client)
 
 To access the game server,
-- download Xonotic game client : https://z.xnz.me/xonotic/builds/xonotic-0.8.2.zip
+- download Xonotic game client : https://dl.unvanquished.net/share/xonotic/release/xonotic-0.8.6.zip
 - execute xonotic.exe
 - select Multiplayer Game
 - input Address for the dedicated server with port number (ex: 13.213.58.171:26000)
