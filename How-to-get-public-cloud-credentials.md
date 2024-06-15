@@ -1,6 +1,6 @@
 
 
-[A step by step guide to creating credentials of each cloud service provider](https://github.com/cloud-barista/cb-coffeehouse/wiki/A-step-by-step-guide-to-creating-credentials-of-each-cloud-service-provider)
+[A step by step guide to creating credentials of each cloud service provider](https://github.com/cloud-barista/cb-coffeehouse/blob/main/docs/Public-Cloud/A-step-by-step-guide-to-creating-credentials-of-each-cloud-service-provider.md)
 
 #### `credentials.conf` 준비
 `conf/template.credentials.conf` 예시 템플릿 파일을
