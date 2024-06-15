@@ -1,5 +1,3 @@
-# Multi-Cloud Infrastructure Management System (CB-Tumblebug)
-
 ## Features of the CB-Tumblebug Subsystem
 
 ### Namespace Management
