@@ -1,4 +1,4 @@
-## Features of the CB-Tumblebug Subsystem
+## Features of the CB-Tumblebug system
 
 ### Namespace Management
 
