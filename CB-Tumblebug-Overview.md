@@ -1,4 +1,4 @@
-# Multi-Cloud Infrastructure Management System (CB-Tumblebug)
+# Multi-Cloud Infrastructure Management System
 
 ## Overview
 
