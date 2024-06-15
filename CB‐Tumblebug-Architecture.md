@@ -1,4 +1,4 @@
-## Subsystem Structure
+## Architecture
 
 The overall structure of the CB-Tumblebug subsystem is shown in the diagram below, with detailed functions defined as follows:
 
