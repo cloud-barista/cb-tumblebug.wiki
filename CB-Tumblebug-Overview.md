@@ -1,23 +1,50 @@
+# Multi-Cloud Infrastructure Management System (CB-Tumblebug)
 
-# 멀티 클라우드 인프라 서비스 통합 관리 프레임워크 (CB-Tumblebug)
+## Overview
 
-여기에서는 사용자가 멀티 클라우드 환경에서 연계된 클라우드 인프라 서비스를 효과적으로 사용 및 관리할 수 있는 멀티 클라우드 인프라 서비스 통합 관리 프레임워크(이하 CB-Tumblebug 서브시스템)를 설명한다. 우선, 멀티 클라우드 인프라 서비스를 정의하고, 멀티 클라우드 인프라 서비스를 통합 관리할 수 있는 CB-Tumblebug 서브시스템의 특징, 구조, 기능에 대해서 기술한다.
+With the integration of various technologies such as AI, Big Data, and IoT with cloud computing, 
+cloud computing has become a fundamental technology for disseminating these diverse technologies. 
+Consequently, the scale of cloud computing is expanding globally, and cloud computing technologies are becoming more advanced. 
+Among these advancements, multi-cloud refers to the use of two or more public clouds, 
+enabling an efficient cloud environment that leverages diverse services from multiple clouds, 
+thus avoiding dependency on a single cloud provider.
 
-아래 그림은 CB-Tumblebug 서브시스템의 통합 관리의 대상인 멀티 클라우드 인프라 자원과 서비스의 개념을 보여주며, 해당 개념은 다음과 같이 정의된다.
-- 멀티 클라우드 인프라 자원 (Multi-Cloud Infra Resource, 이하 MCIR): 다수의 클라우드 상에서 제공되는 MCIS를 생성 및 운용하기 위한 클라우드 인프라 자원들
-  - 클라우드 인프라 자원: 이미지, VM 사양, 네트워크, VM 접속을 위한 자원 등
-- 멀티 클라우드 인프라 서비스 (Multi-Cloud Infra Service, 이하 MCIS): 지역적으로 분포된 클라우드의 클라우드 인프라 서비스(VM 등)들을 특정 목적(응용서비스, 애플리케이션 등)을 위하여 상호 연계한 논리적인 관리 그룹
+Public Cloud Service Providers (CSPs) are expanding their service regions globally. 
+AWS, Azure, GCP, and Alibaba collectively have more than 100 regions worldwide. 
+(Each region typically consists of multiple Availability Zones, and each Availability Zone generally corresponds to a single data center)
+Considering this expansion, the use of multi-cloud is expected to increase further.
 
-멀티 클라우드 인프라 자원(MCIR)은 멀티 클라우드 인프라 서비스를 구성하기 위해서 사용하는 자원으로, 사용자 편의를 위해 Cloud-Barista에 등록된 사용자 자원을 의미하며, 클라우드 서비스 제공자(CSP)의 클라우드 인프라 자원에 대응될 수 있다. 멀티 클라우드 인프라 서비스(MCIS)는 하나 이상의 클라우드 인프라 서비스의 논리적 그룹으로 볼 수 있다. Cloud-Barista에서 다루고 있는 대표적인 클라우드 인프라 서비스는 VM 형태의 서비스이다.
 
-<br>
-<center><img src="https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/docs/images/4-13.png" alt="멀티 클라우드 인프라 자원 및 서비스 개념도" width="600"/></center>
-<br>
+## Concept
 
-아래 그림은 CB-Tumblebug 서브시스템의 개념도를 보여준다. CB-Tumblebug 서브시스템은 사용자의 다양한 요구사항에 따라 최적의 MCIS를 배치 및 스케줄링하고, 다수의 클라우드 서비스 제공자를 통해서 실제 VM을 프로비저닝하며, 생성된 VM들을 MCIS 형태로 구성하여 MCIS의 라이프사이클을 관리할 수 있다.
+Cloud-Barista is an open-source project that provides a variety of common functionalities for multi-cloud environments, 
+including infrastructure management, application management, and large-scale monitoring. 
+Among these, CB-Tumblebug is a software framework (system) for the management of multi-cloud infrastructures composed of heterogeneous cloud resources. Through CB-Tumblebug, resources from various clouds around the world can be easily provisioned and controlled as a unified entity.
+This allows for the dynamic creation and integrated management of global-scale multi-cloud infrastructures.
 
-CB-Tumblebug 서브시스템은 최적의 MCIS 배치 및 스케줄링을 위해서 MCIS 배치 계획을 위한 정보를 정적(메타데이터를 통해 수집할 수 있는 변경이 빈번하지 않은 정보)이나 동적(정보의 변경이 빈번하여 측정을 통해서 수집이 필요한 정보)으로 수집하고, 해당 정보를 기반으로 VM을 최적으로 배치하며, 멀티 클라우드에 걸쳐 지역적으로 떨어진 VM들을 고려한 MCIS 단위의 최적 배치를 지원하는 특징을 가지고 있다.
+The multi-cloud infrastructure managed by CB-Tumblebug utilizes various public clouds distributed globally, 
+combining and interconnecting one or more cloud infrastructure resources.
+(Virtual machine, Kubernetes cluster, networks, subnet, security group, access key, NLB, etc.) 
 
-<br>
-<center><img src="https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/docs/images/4-14.png" alt="MCIS 통합 관리 프레임워크 개념도" width="600"/></center>
-<br>
+CB-Tumblebug interconnects network resources and VMs from different CSPs,
+presenting them to the user as a single virtual cloud infrastructure. 
+Since the multi-cloud infrastructure provided by CB-Tumblebug targets resources from clouds around the world, 
+understanding the actual performance of each cloud resource is a crucial factor in provisioning.
+
+
+### Global Scale Multi-Cloud Infrastructure Management
+
+![image](https://github.com/cloud-barista/cb-tumblebug/assets/5966944/82f0e992-39e0-4077-8a1a-bbb7207d3e1f)
+
+### Structure of a MCIS (multi-cloud infra service) object
+
+![image](https://github.com/cloud-barista/cb-tumblebug/assets/5966944/f2b072c0-cf79-4774-98e1-bda2251aea1d)
+
+
+## Features
+
+- **Unified Provisioning**: Seamlessly integrates and manages resources across multiple public clouds.
+- **Unified Control**: Provides a unified interface for provisioning and controlling cloud resources from different CSPs.
+- **Dynamic Management**: Supports the dynamic provisioning and management of global-scale multi-cloud infrastructures.
+- **Performance-Aware Provisioning**: Ensures optimal resource provisioning by understanding the actual performance of each cloud resource.
+
