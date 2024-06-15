@@ -1,10 +1,7 @@
 ## Architecture
 
-The overall structure of the CB-Tumblebug subsystem is shown in the diagram below, with detailed functions defined as follows:
+The overall structure of the CB-Tumblebug subsystem is as follows:
 
-<br>
-<center><img src="https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/docs/images/4-15.png" alt="MCIS Integrated Management Framework Structure"/></center>
-<br>
 
 1. **Namespace Manager**  
    Namespaces are a concept used to specify the space in which objects belong. Even if objects have the same name, they can be distinguished by their namespaces. This logical separation allows users to manage and control their MCIR and MCIS objects based on different namespaces. For instance, different projects can use different namespaces to isolate their MCIR and MCIS. The Namespace Manager provides functionalities to create, view, and delete namespace objects.
@@ -29,3 +26,6 @@ The overall structure of the CB-Tumblebug subsystem is shown in the diagram belo
 
 The CB-Tumblebug subsystem communicates with the multi-cloud infrastructure interface framework for VM and resource creation and with the multi-cloud integrated monitoring framework to share the status of MCIS. Similar to other frameworks, CB-Tumblebug uses middleware to relay communication between these frameworks.
 
+<br>
+<center><img src="https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/docs/images/4-15.png" alt="MCIS Integrated Management Framework Structure"/></center>
+<br>
