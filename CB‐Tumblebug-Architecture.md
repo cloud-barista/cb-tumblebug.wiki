@@ -21,10 +21,10 @@ The overall structure of the CB-Tumblebug subsystem is as follows:
 6. **MCIS Specialized Services**  
    These services address the challenges of running distributed applications in a multi-cloud environment with geographically dispersed VMs. They include "MCIS Unified Subnet Environment (MC-VPN)" and "MCIS Load Balancing (MC-LB)". Users can select these services during MCIS deployment, which then configure the MCIS with the chosen specialized service environments.
 
-7. **MCIS Integrated Management Open API Runtime**  
+7. **Open API Runtime**  
    The CB-Tumblebug subsystem includes an open API runtime server to offer MCIS functionalities to other frameworks or users. It also includes an open API client to leverage functionalities from other frameworks.
 
-The CB-Tumblebug subsystem communicates with the multi-cloud infrastructure interface framework for VM and resource creation and with the multi-cloud integrated monitoring framework to share the status of MCIS. Similar to other frameworks, CB-Tumblebug uses middleware to relay communication between these frameworks.
+
 
 <br>
 <center><img src="https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/docs/images/4-15.png" alt="MCIS Integrated Management Framework Structure"/></center>
