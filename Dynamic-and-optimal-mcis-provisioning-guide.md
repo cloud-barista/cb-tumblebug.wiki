@@ -5,12 +5,13 @@ CB-TB에서는 MCIS를 구성하는 VM 서비스를 선정하기 위해서 최�
 1. VM 사양 기반 선정
 1. VM 가격 기반 선정
 1. VM 위치 기반 선정
-1. VM 성능 기반 선정 (WIP: 현재 [cloudspec.svc](https://github.com/cloud-barista/cb-tumblebug/blob/main/assets/cloudspec.csv)에 evaluationScore01 항목으로만 동작함. Prime Number 계산 성능에 해당하지만, 정확하게 측정된 값은 아님)
+1. VM 성능 기반 선정 
+(WIP: 현재 [cloudspec.svc](https://github.com/cloud-barista/cb-tumblebug/blob/main/assets/cloudspec.csv)에 evaluationScore01 항목으로 동작. Prime Number 계산 성능에 해당하지만, 개략적 측정 값 기반으로 운용)
    - CPU를 통한 계산 성능 (Prime Number 계산)
    - Memory 읽기 쓰기 성능
    - Disk 읽기 쓰기 성능
    - DB 읽기 쓰기 트랜잭션 성능
-1. ...
+
 
 ## 1 단계) 시스템 환경 설정
 
