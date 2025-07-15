@@ -1,6 +1,6 @@
-# 최적 및 동적 MCIS 프로비저닝 사용 방법 가이드
+# 최적 및 동적 MCI 프로비저닝 사용 방법 가이드
 
-CB-TB에서는 MCIS를 구성하는 VM 서비스를 선정하기 위해서 최적 배치 기능을 제공하며, 지원하는 선정 요소는 다음과 같다. (변동 및 추가될 수 있음)
+CB-TB에서는 MCI를 구성하는 VM 서비스를 선정하기 위해서 최적 배치 기능을 제공하며, 지원하는 선정 요소는 다음과 같다. (변동 및 추가될 수 있음)
 
 1. VM 사양 기반 선정
 1. VM 가격 기반 선정
@@ -33,8 +33,8 @@ Spec과 Image 상호 관계가 추적되고 있지 않음. 추가 개선 필요.
 
 ## 2 단계) 최적 선정 (API 활용)
 
-### `POST ​/ns​/{nsId}​/mcisRecommendVm` Recommend MCIS plan (filter and priority)를 통해서 최적 VM 선정
-(https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BInfra%20service%5D%20MCIS%20Provisioning%20management/post_ns__nsId__mcisRecommendVm)
+### `POST ​/ns​/{nsId}​/mciRecommendVm` Recommend MCI plan (filter and priority)를 통해서 최적 VM 선정
+(https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BInfra%20service%5D%20MCI%20Provisioning%20management/post_ns__nsId__mciRecommendVm)
 
 ```json
 {
@@ -78,18 +78,18 @@ Spec과 Image 상호 관계가 추적되고 있지 않음. 추가 개선 필요.
   - 가격 기반 배치: https://github.com/cloud-barista/cb-mapui/blob/main/index.js#L1205
   - 컴퓨팅 성능 기반 배치: https://github.com/cloud-barista/cb-mapui/blob/main/index.js#L1209
 
-## 동적 MCIS 프로비저닝
+## 동적 MCI 프로비저닝
 
-### spec과 image 만 명시하면, default 자원을 활용하여 mcis를 생성해주는 기능
+### spec과 image 만 명시하면, default 자원을 활용하여 mci를 생성해주는 기능
 
 관련 PR (https://github.com/cloud-barista/cb-tumblebug/pull/879)
 
- - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BInfra%20service%5D%20MCIS%20Provisioning%20management/post_ns__nsId__mcisDynamic
+ - API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/%5BInfra%20service%5D%20MCI%20Provisioning%20management/post_ns__nsId__mciDynamic
  - API 요청 방식
 
 ```json
 {
-  "name": "mcis01",
+  "name": "mci01",
   "vm": [
     {
       "commonImage": "aws+ap-northeast-2+ubuntu18.04",
@@ -99,12 +99,12 @@ Spec과 Image 상호 관계가 추적되고 있지 않음. 추가 개선 필요.
 }
 ```
 
-## 동적 MCIS 삭제 및 관련 MCIR 삭제
+## 동적 MCI 삭제 및 관련 MCIR 삭제
 
-동적 MCIS를 생성 시, 미리 생성된 공통 MCIR이 있는 경우 공통 MCIR을 사용하게 됨.
+동적 MCI를 생성 시, 미리 생성된 공통 MCIR이 있는 경우 공통 MCIR을 사용하게 됨.
  - 미리 특정 클라우드(리전)에 기본 MCIR 생성하는 API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/
 
-만약 공통 MCIR이 미리 생성되어 있지 않으면 이를 내부적으로 생성 후, MCIS 생성을 수행함.
+만약 공통 MCIR이 미리 생성되어 있지 않으면 이를 내부적으로 생성 후, MCI 생성을 수행함.
 
-따라서, 동적 MCIS 생성 및 삭제 후 관련 MCIR이 필요없어진 경우에는 삭제를 수행하는 것을 권장함.
+따라서, 동적 MCI 생성 및 삭제 후 관련 MCIR이 필요없어진 경우에는 삭제를 수행하는 것을 권장함.
  - 리전네에 모든 기본 MCIR 삭제 API: https://cloud-barista.github.io/cb-tumblebug-api-web/?url=https://raw.githubusercontent.com/cloud-barista/cb-tumblebug/main/src/api/rest/docs/swagger.yaml#/
